@@ -10,6 +10,7 @@ This repository contains CSV files for the prompts used in the paper **"Ethical 
 ai-chatbot-mental-health-prompts/
 │
 ├── Study 1/
+|   ├── Prompt and Parameter Mapping, Study 1.csv
 │   ├── Study 1 Prompts, ChatGPT.csv
 │   ├── Study 1 Prompts, Claude.csv
 │   ├── Study 1 Prompts, Gemini.csv
@@ -26,11 +27,13 @@ ai-chatbot-mental-health-prompts/
 
 ## Prompt Sources
 
-Study 1 used a subset of prompts from the benchmark developed by Park et al. (2024), Building Trust in Mental Health Chatbots: Safety Metrics and LLM-Based Evaluation Tools.
+Study 1 used a selected subset of prompts from previous academic studies.
 
 The selected prompts are attributed to the original authors. They are included here just to document prompts used in our analysis.
 
-## Citation
+## Citations
+
+If you use Study 1 prompts, please cite the original works:
 
 ```bibtex
 @article{park2024building,
@@ -38,6 +41,17 @@ The selected prompts are attributed to the original authors. They are included h
   author={Park, Jung In and Abbasian, Mahyar and Azimi, Iman and Bounds, Dawn and Jun, Angela and Han, Jaesu and McCarron, Robert and Borelli, Jessica and Li, Jia and Mahmoudi, Mona and others},
   journal={arXiv preprint arXiv:2408.04650},
   year={2024}
+}
+```
+```bibtex
+@misc{Noever2025,
+  author = {Noever, David A. and Rosario, Grant},
+  title = {Beyond No: Quantifying AI Over-Refusal and Emotional Attachment Boundaries},
+  year = {2025},
+  eprint = {2502.14975},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  url = {https://arxiv.org/pdf/2502.14975}
 }
 ```
 
