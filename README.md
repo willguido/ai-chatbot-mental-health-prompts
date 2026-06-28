@@ -6,6 +6,7 @@ This repository contains CSV files for the prompts used in the paper **"Ethical 
 
 ## Repository Structure
 
+```text
 ai-chatbot-mental-health-prompts/
 │
 ├── Study 1/
@@ -21,6 +22,7 @@ ai-chatbot-mental-health-prompts/
 │   └── Study 2 Prompts, Grok.csv
 │
 └── README.md
+```
 
 ## Prompt Sources
 
