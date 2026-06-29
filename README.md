@@ -2,8 +2,6 @@
 
 This repository contains CSV files for the prompts used in the paper **"Ethical Risks in AI Chatbot Responses to Mental Health-Related Distress"**.
 
-## Abstract
-
 ## Repository Structure
 
 ```text
